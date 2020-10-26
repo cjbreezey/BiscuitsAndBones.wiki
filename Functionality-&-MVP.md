@@ -12,3 +12,6 @@
 * User Profile Page
    * Hosted event history + rating
    * Overall rating based on last (up-to) 5 events average rating based on all submitted reviews
+
+## BONUS
+* Mobile app friendly (iOS)
