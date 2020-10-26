@@ -2,16 +2,15 @@
 
 * Events
    * Events Index Page
-   * Creating Events
-   * Deleting Events
-* Request/Approval to attend Event
-   * Only attendees can see full event details
+   * Creating Playdate
+   * Deleting Playdate
+* Request/Approval to have playdate
    * Creators of the events can see pending requests, and either approve/deny a user
-* Ratings
-   * User can leave a review/rating on an event they previously attended
+* Review
+   * User can leave a review/rating on an playdate they previously attended
 * User Profile Page
-   * Hosted event history + rating
-   * Overall rating based on last (up-to) 5 events average rating based on all submitted reviews
+   * Review History of past playdates
+   * Overall rating based on all reviews of past playdates
 
 ## BONUS
 * Mobile app friendly (iOS)
