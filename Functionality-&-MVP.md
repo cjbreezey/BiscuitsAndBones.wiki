@@ -4,8 +4,8 @@
    * Events Index Page
    * Creating Playdate
    * Deleting Playdate
-* Request/Approval to have playdate
-   * Creators of the events can see pending requests, and either approve/deny a user
+* Join or Leave playdate
+   * Users can join playdate events, as well as leave them. Events will reflect this in the attendees list. 
 * Review
    * User can leave a review/rating on an playdate they previously attended
 * User Profile Page
