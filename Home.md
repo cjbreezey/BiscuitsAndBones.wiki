@@ -1,6 +1,6 @@
 ## # Welcome to the BiscuitsAndBones
 
-BiscuitsAndBones Live - (Expected Live on 10/30)
+[Biscuits and Bones Live](http://biscuitsnbones.herokuapp.com/)
 
 [Background and Overview](https://github.com/cjbreezey/BiscuitsAndBones/wiki/Background-and-Overview)
 
